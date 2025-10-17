@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <img src="img/nicole.jpg" id="profilePic" style="width:200px; border-radius:50%; height:180px; cursor:pointer;">
+      <h1>Nicole T. Vacal</h1>
+      <p style="color:gray">Web Developer / Tech Enthusiast</p>
+      <p>Email: <a href="mailto:vacalnicole3@gmail.com">vacalnicole3@gmail.com</a></p>
+      <p>Address: Brgy. Victory, Dulag, Leyte</p>
+    </div>
+
+    <div class="right">
+      <h1 style="color: blue">About Me</h1>
+      <hr>
+      <p>Hello! I am Nicole T. Vacal, an Information Technology student who enjoys learning about computers, programming, and web development. I like solving problems and creating simple, useful projects that can help others.</p>
+
+      <h1 style="color: blue">Education</h1>
+      <hr>
+      <p>Bachelor of Science in Information Technology</p>
+      <p>Eastern Visayas State University - Dulag Campus</p>
+
+      <h1 style="color: blue">Skills</h1>
+      <hr>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Web Design</li>
+      </ul>
+
+      <h1 style="color: blue">Hobbies</h1>
+      <hr>
+      <ul>
+        <li>Reading</li>
+        <li>Drawing</li>
+        <li>Watching Coding Tutorials</li>
+      </ul>
+
+      <h1 style="color: blue">Contact</h1>
+      <hr>
+      <p>You can reach me at: <a href="mailto:vacalnicole3@gmail.com">vacalnicole3@gmail.com</a></p>
+    </div>
+  </div>
+
+  <!-- Zoom overlay -->
+  <div class="zoom-overlay" id="zoomOverlay">
+    <img src="nicole.jpg" alt="Profile Photo">
+  </div>
+
+  <script>
+    const profilePic = document.getElementById('profilePic');
+    const zoomOverlay = document.getElementById('zoomOverlay');
+
+    profilePic.addEventListener('click', () => {
+      zoomOverlay.style.display = 'flex';
+    });
+
+    zoomOverlay.addEventListener('click', () => {
+      zoomOverlay.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
